@@ -1,6 +1,6 @@
 {
   "name": "@safrochaindev/safhandle",
-  "version": "0.0.0",
+  "version": "0.1.0-beta",
   "description": "TypeScript/JavaScript client for SafHandle short names and phone links on Safrochain",
   "license": "MIT",
   "repository": {
